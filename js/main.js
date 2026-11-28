@@ -18,7 +18,7 @@ const tripsList = document.querySelector("#trips-list");
 const tripsEmpty = document.querySelector("#trips-empty");
 
 let countries = [];
-let savedCodes = new Set(getItem("savedTrips", []));
+const savedCodes = new Set(getItem("savedTrips", []));
 
 /** Show a message in the live region (read aloud by screen readers). */
 function setStatus(message, { loading = false } = {}) {
