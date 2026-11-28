@@ -1,23 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Travel Planner | Explore countries and plan your trip</title>
-  <meta name="description" content="Explore countries, compare destinations, convert currencies and keep a list of the trips you want to take.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E">
+  <meta name="description"
+    content="Explore countries, compare destinations, convert currencies and keep a list of the trips you want to take.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%8D%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/animations.css">
   <script type="module" src="js/main.js"></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
-    <p class="brand">Travel Planner</p>
+    <a class="brand" href="#/explore">Travel Planner</a>
     <nav aria-label="Main">
       <ul class="nav-list">
         <li><a href="#/explore" data-nav="explore">Explore</a></li>
@@ -34,7 +39,8 @@
       <h1 id="explore-title" tabindex="-1">Explore countries</h1>
       <form class="search-form" role="search" id="search-form">
         <label for="search-input">Search by country name</label>
-        <input id="search-input" type="search" placeholder="Try &quot;Japan&quot; or &quot;Brazil&quot;" autocomplete="off">
+        <input id="search-input" type="search" placeholder="Try &quot;Japan&quot; or &quot;Brazil&quot;"
+          autocomplete="off">
       </form>
       <p id="status" class="status" role="status" aria-live="polite"></p>
       <ul id="country-grid" class="country-grid"></ul>
@@ -61,4 +67,5 @@
     <p>Data from REST Countries and Frankfurter. Built for WDD330.</p>
   </footer>
 </body>
+
 </html>

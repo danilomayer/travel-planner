@@ -12,7 +12,11 @@
   --font-body: "Inter", system-ui, sans-serif;
 }
 
-*, *::before, *::after { box-sizing: border-box; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -22,9 +26,17 @@ body {
   line-height: 1.5;
 }
 
-h1, .brand { font-family: var(--font-heading); color: var(--ocean); }
+h1,
+.brand {
+  font-family: var(--font-heading);
+  color: var(--ocean);
+}
 
-:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+
+:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 2px;
+}
 
 .skip-link {
   position: absolute;
@@ -33,7 +45,11 @@ h1, .brand { font-family: var(--font-heading); color: var(--ocean); }
   color: var(--white);
   padding: var(--space) 1rem;
 }
-.skip-link:focus { left: 0; z-index: 10; }
+
+.skip-link:focus {
+  left: 0;
+  z-index: 10;
+}
 
 /* Header and navigation */
 .site-header {
@@ -45,17 +61,60 @@ h1, .brand { font-family: var(--font-heading); color: var(--ocean); }
   padding: 0.75rem 1rem;
   background: var(--ocean);
 }
-.brand { margin: 0; font-size: 1.25rem; color: var(--white); }
-.nav-list { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; padding: 0; list-style: none; }
-.nav-list a { color: var(--white); text-decoration: none; padding: 0.25rem 0; border-bottom: 3px solid transparent; }
-.nav-list a[aria-current="page"] { border-bottom-color: var(--coral); }
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.brand:hover {
+  text-decoration: underline;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-list a[aria-current="page"] {
+  border-bottom-color: var(--coral);
+}
 
 /* Layout */
-main { max-width: 72rem; margin: 0 auto; padding: 1rem; }
-.view[hidden] { display: none; }
+main {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
 
-.search-form { display: grid; gap: var(--space); max-width: 28rem; margin-bottom: 1rem; }
-.search-form label { font-weight: 600; }
+.view[hidden] {
+  display: none;
+}
+
+.search-form {
+  display: grid;
+  gap: var(--space);
+  max-width: 28rem;
+  margin-bottom: 1rem;
+}
+
+.search-form label {
+  font-weight: 600;
+}
+
 .search-form input {
   padding: 0.75rem;
   font: inherit;
@@ -63,7 +122,10 @@ main { max-width: 72rem; margin: 0 auto; padding: 1rem; }
   border-radius: var(--radius);
 }
 
-.status { min-height: 1.5rem; margin: 0 0 1rem; }
+.status {
+  min-height: 1.5rem;
+  margin: 0 0 1rem;
+}
 
 /* Country cards */
 .country-grid {
@@ -74,6 +136,7 @@ main { max-width: 72rem; margin: 0 auto; padding: 1rem; }
   padding: 0;
   list-style: none;
 }
+
 .country-card {
   display: flex;
   flex-direction: column;
@@ -82,11 +145,35 @@ main { max-width: 72rem; margin: 0 auto; padding: 1rem; }
   box-shadow: 0 2px 8px rgb(11 60 93 / 15%);
   overflow: hidden;
 }
-.country-card img { width: 100%; height: 9rem; object-fit: cover; background: var(--sand); }
-.country-card__body { display: grid; gap: 0.25rem; padding: 1rem; flex: 1; }
-.country-card h2 { margin: 0; font-family: var(--font-heading); font-size: 1.1rem; color: var(--ocean); }
-.country-card p { margin: 0; }
-.country-card__actions { padding: 0 1rem 1rem; }
+
+.country-card img {
+  width: 100%;
+  height: 9rem;
+  object-fit: cover;
+  background: var(--sand);
+}
+
+.country-card__body {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem;
+  flex: 1;
+}
+
+.country-card h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--ocean);
+}
+
+.country-card p {
+  margin: 0;
+}
+
+.country-card__actions {
+  padding: 0 1rem 1rem;
+}
 
 .save-btn {
   font: inherit;
@@ -97,10 +184,20 @@ main { max-width: 72rem; margin: 0 auto; padding: 1rem; }
   color: var(--charcoal);
   cursor: pointer;
 }
-.save-btn[aria-pressed="true"] { background: var(--coral); color: var(--charcoal); }
 
-.site-footer { padding: 1rem; text-align: center; font-size: 0.9rem; }
+.save-btn[aria-pressed="true"] {
+  background: var(--coral);
+  color: var(--charcoal);
+}
+
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
 
 @media (min-width: 48rem) {
-  main { padding: 2rem; }
+  main {
+    padding: 2rem;
+  }
 }

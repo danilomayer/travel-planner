@@ -75,7 +75,7 @@ function renderTrips() {
 
 /** Load data and draw the first screen. */
 async function init() {
-  initRouter(() => {});
+  initRouter(() => { });
   setStatus("Loading countries...", { loading: true });
 
   try {
@@ -84,7 +84,7 @@ async function init() {
     renderTrips();
   } catch (error) {
     console.error(error);
-    setStatus("We could not load the countries. Check your connection and refresh the page.");
+    setStatus(error.message || "We could not load the countries. Refresh the page to try again.");
   }
 }
 
