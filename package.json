@@ -1,0 +1,14 @@
+{
+  "name": "travel-planner",
+  "version": "0.1.0",
+  "description": "WDD330 final project: explore countries and plan international trips.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0"
+  }
+}
